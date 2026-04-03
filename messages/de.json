@@ -1,0 +1,1287 @@
+{
+  "navbar": {
+    "catalog": "Catalog",
+    "about": "About Us",
+    "gallery": "Galerie",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "findCar": "Find car",
+    "addCar": "Add Car"
+  },
+  "welcome": {
+    "title": {
+      "Welcome": "Welcome to",
+      "WeltCar": "WeltCar"
+    },
+    "subtitle": "Your Gateway to Luxury Automotive Excellence",
+    "description": "At WeltCar, we specialize in providing the finest exclusive vehicles, ensuring luxury and sophistication in every drive. With our vast selection of top-tier cars, personalized service, and exclusive offers, we make your dream of owning a premium vehicle a reality. Experience the pinnacle of automotive excellence with WeltCar.",
+    "button": {
+      "startSearch": "Start your search"
+    }
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "luxury": {
+      "title": "Discover Luxury",
+      "description": "Explore our curated collection of exclusive vehicles, each selected for its unparalleled quality and elegance. Begin your journey into luxury today"
+    },
+    "consultation": {
+      "title": "Personalized Consultation",
+      "description": "Our expert consultants are dedicated to understanding your unique preferences and needs, providing tailored advice and support to help you find your perfect car"
+    },
+    "saving": {
+      "title": "Exclusive Savings",
+      "description": "Enjoy exclusive deals and savings on the most luxurious vehicles. At WeltCar, we make high-end car ownership accessible"
+    }
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Us?",
+    "description": "At WeltCar, we pride ourselves on delivering exceptional service and exclusive access to the world’s finest cars. Our commitment to quality, personalized attention, and customer satisfaction sets us apart. Choose WeltCar for a seamless, luxurious car-buying experience.",
+    "button": {
+      "chooseCar": "Choose your car"
+    }
+  },
+  "joinOurNewsletter": {
+    "title": "Join Our Newsletter",
+    "stayUpdated": {
+      "title": "Stay Updated with WeltCar's Latest News",
+      "description": "Sign up for our newsletter to receive exclusive insights and updates on the latest luxury cars and special promotions. Don’t miss out on the chance to be the first to know about our exciting offers and news."
+    },
+    "subscribe": {
+      "title": "Subscribe Now and Never Miss a Deal",
+      "description": "Join our newsletter to stay informed and connected with the world of luxury automobiles. Be a part of our elite community and enjoy the benefits of being in the know."
+    },
+    "placeholder": "example@mail.com",
+    "button": {
+      "sendEmail": "Send email"
+    }
+  },
+  "filters": {
+    "input": {
+      "searchByCarName": "Search by car name"
+    },
+    "title": "Filters",
+    "button": {
+      "clear": "Clear",
+      "filters": "Filters"
+    },
+    "brands": "Brands",
+    "models": "Models",
+    "year": "Year",
+    "price": "Price",
+    "exterior": "Exterior",
+    "interior": "Interior"
+  },
+  "download": {
+    "title": "Download the catalog",
+    "filters": "Filters",
+    "results": {
+      "title": "Results"
+    },
+    "selectFileType": {
+      "select": "Select",
+      "fileType": "File Type:",
+      "pdf": "PDF",
+      "csv": "CSV"
+    },
+    "button": {
+      "grid": "Grid",
+      "list": "List",
+      "download": "Download"
+    },
+    "sortBy": {
+      "title": "Sort By :"
+    }
+  },
+  "catalog": {
+    "notFound": {
+      "title": "Sorry, nothing found"
+    },
+    "exterior": {
+      "title": "exterior",
+      "label": "color"
+    },
+    "interior": {
+      "title": "interior",
+      "label": "color"
+    },
+    "button": {
+      "seeMore": "See more"
+    }
+  },
+  "about": {
+    "title": {
+      "about": "About",
+      "weltCar": "WeltCar"
+    },
+    "description": "At WeltCar, we are committed to delivering the ultimate luxury automotive experience. Our mission is to provide discerning clients with a curated selection of VIP vehicles, exceptional customer service, and exclusive benefits. With years of expertise in the high-end car market, we ensure that each interaction is tailored to meet your specific needs and desires. Discover a world where luxury meets excellence with WeltCar.",
+    "button": {
+      "startSearch": "Start your search"
+    }
+  },
+  "fastFacts": {
+    "title": {
+      "about": "Fast Facts About",
+      "WeltCar": "WeltCar"
+    },
+    "premiumVehicles": {
+      "title": "500",
+      "subtitle": "Premium Vehicles Sold Annually",
+      "description": "Our extensive inventory and expert sales team ensure that we meet the high demand for luxury cars, serving clients from all around the world."
+    },
+    "repeatCustomers": {
+      "title": "90%",
+      "subtitle": "Repeat Customers",
+      "description": "A significant majority of our clients return for their next luxury vehicle purchase, a testament to our exceptional service and the quality of our vehicles."
+    },
+    "yearsExperience": {
+      "title": "20+",
+      "subtitle": "Years of Experience in the Luxury Auto Industry",
+      "description": "Our deep industry knowledge and long-standing relationships with top car manufacturers guarantee that you receive the best vehicles and services available."
+    }
+  },
+  "favorites": {
+    "title": {
+      "favorites": "Favorites"
+    },
+    "catalog": {
+      "button": {
+        "seeMore": "See more",
+        "remove": "Remove from favorites"
+      }
+    },
+    "toast": {
+      "success": {
+        "delete": "Favorite car deleted"
+      }
+    },
+    "nocars": {
+      "title": "You have no added the cars"
+    },
+    "button": {
+      "addCar": "Add car"
+    },
+    "message": {
+      "toast": {
+        "add": "Favorite car is added",
+        "delete": "Favorite car is deleted"
+      }
+    }
+  },
+  "authorization": {
+    "favorites": {
+      "title": {
+        "canAdd": "You can add to favorites",
+        "only": "only if you are authorized",
+        "signUp": "Sign Up",
+        "dontHaveAccount": "I don’t have an account."
+      }
+    },
+    "button": {
+      "signIn": "SIGN IN",
+      "signUp": "SIGN UP"
+    },
+    "signIn": {
+      "resetPass": {
+        "title": "Please, check your email to reset your password!"
+      },
+      "button": {
+        "gotIt": "Got it!",
+        "continue": "Continue",
+        "cancel": "Cancel",
+        "forgot": "Forgot password?"
+      },
+      "email": {
+        "placeholder": "example@mail.com",
+        "title": "Email address"
+      },
+      "password": {
+        "placeholder": "Enter your password",
+        "title": "Password"
+      }
+    },
+    "signUp": {
+      "confirmReg": {
+        "title": "Please, check your email to confirm registration!"
+      },
+      "button": {
+        "gotIt": "Got it!",
+        "customer": "I`am a customer",
+        "partner": "I`am a partner",
+        "continue": "Continue"
+      },
+      "company": {
+        "placeholder": "Enter your company name",
+        "title": "Company name"
+      },
+      "taxNumber": {
+        "placeholder": "Enter your tax number",
+        "title": "Tax number"
+      },
+      "files": {
+        "label": "Upload your passport and company registration",
+        "title": "Select a file"
+      },
+      "email": {
+        "placeholder": "example@mail.com",
+        "title": "Email address"
+      },
+      "phone": {
+        "title": "Phone number"
+      },
+      "password": {
+        "placeholder": "Enter your password",
+        "title": "Password"
+      },
+      "termAccept": {
+        "label": "I agree with the partners agreement"
+      },
+      "customer": {
+        "name": {
+          "placeholder": "Enter your name",
+          "title": "Name"
+        },
+        "email": {
+          "placeholder": "example@mail.com",
+          "title": "Email address"
+        },
+        "phone": {
+          "title": "Phone number"
+        },
+        "password": {
+          "placeholder": "Enter your password",
+          "title": "Password"
+        },
+        "termAccept": {
+          "label": "I agree with the privacy policy"
+        },
+        "button": {
+          "continue": "Continue"
+        }
+      }
+    }
+  },
+  "team": {
+    "title": "Our Team",
+    "description": "Our team at WeltCar is composed of industry experts dedicated to providing you with the best luxury car buying experience. We work together to ensure that every aspect of your interaction with us is seamless and satisfying, making your journey to owning a premium vehicle both enjoyable and memorable.",
+    "members": {
+      "oleg": {
+        "name": "Oleg",
+        "position": "Founder, Director"
+      },
+      "natalia": {
+        "name": "Natalia",
+        "position": "Founder, Director"
+      },
+      "sergey": {
+        "name": "Sergey",
+        "position": "Director, Partner"
+      },
+      "alexander": {
+        "name": "Alexander",
+        "position": "Purchasing Manager"
+      },
+      "agassi": {
+        "name": "Agassi",
+        "position": "Administrative Manager"
+      }
+    }
+  },
+  "partners": {
+    "title": "Our Partners",
+    "button": {
+      "forAll": "Learn More"
+    },
+    "carLogistics": {
+      "title": "Car Logistics",
+      "description": "We handle the logistics of cars, containers, and more, whether via auto transport or air freight. Let us take care of your logistics needs with precision and care."
+    },
+    "legalAssistance": {
+      "title": "Legal Assistance",
+      "description": "Our legal experts are here to assist with all your business-related legal inquiries and issues. Reach out to us for professional support and reliable advice."
+    },
+    "itSupport": {
+      "title": "IT Support",
+      "description": "We provide expert support in custom website and ERP development, ensuring your digital platforms run smoothly. Our team is ready to solve any technical challenges."
+    }
+  },
+  "Blog": {
+    "breadcrump": {
+      "main": "Main",
+      "blog": "Blog"
+    },
+    "title": "Blog",
+    "notFound": {
+      "title": "Sorry, nothing found"
+    }
+  },
+  "gallery": {
+    "breadcrump": {
+      "main": "Main",
+      "gallery": "Gallery"
+    },
+    "title": {
+      "gallery": "Gallery"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "ourPartners": {
+      "title": "Our Partners"
+    },
+    "description": "Whether you have questions about our vehicles, need assistance with your purchase, or want to learn more about our services, we are here to help. Reach out to us through any of the following methods:",
+    "address": {
+      "label": "Address",
+      "value": "Theodor-Fontane-Straße 2, 22848 Norderstedt"
+    },
+    "email": {
+      "label": "Email"
+    },
+    "phone": {
+      "label": "Phone"
+    },
+    "messenger": {
+      "label": "Messenger"
+    },
+    "social": {
+      "label": "Social"
+    },
+    "form": {
+      "fullName": {
+        "label": "Full name",
+        "placeholder": "Enter your name"
+      },
+      "emailAddress": {
+        "label": "Email address",
+        "placeholder": "example@mail.com"
+      },
+      "phoneNumber": {
+        "label": "Phone number"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Enter message"
+      },
+      "button": {
+        "send": "Send"
+      }
+    }
+  },
+  "findCar": {
+    "title": "Find Car",
+    "description": "If you are looking for a specific car, please fill out the form, and our specialist will contact you to provide all the necessary information. We strive to make the process of searching for and purchasing a car as convenient as possible for you.",
+    "form": {
+      "fullName": {
+        "label": "Full name"
+      },
+      "emailAddress": {
+        "label": "Email address",
+        "placeholder": "some@email.com"
+      },
+      "phoneNumber": {
+        "label": "Phone number"
+      },
+      "brand": {
+        "label": "Brand"
+      },
+      "model": {
+        "label": "Model"
+      },
+      "specification": {
+        "label": "Specification"
+      },
+      "engineType": {
+        "label": "Engine Type",
+        "placeholder": "Enter",
+        "petrol": {
+          "value": "Petrol"
+        },
+        "diesel": {
+          "value": "Diesel"
+        },
+        "electrical": {
+          "value": "Electrical"
+        },
+        "hybrid": {
+          "value": "Hybrid"
+        }
+      },
+      "color": {
+        "label": "Color",
+        "placeholder": "Black magenta"
+      },
+      "requestTime": {
+        "label": "Request Time",
+        "placeholder": "Enter",
+        "immediate": {
+          "value": "Immediate"
+        },
+        "month": {
+          "value": "Month"
+        },
+        "readyToWait": {
+          "value": "Ready to wait"
+        }
+      },
+      "additional": {
+        "label": "Additional",
+        "placeholder": "Enter"
+      },
+      "button": {
+        "send": "Send"
+      }
+    },
+    "modal": {
+      "title": "Thank you!",
+      "description": "Thank you, your request has been accepted. Soon it will be processed."
+    }
+  },
+  "badge": {
+    "sold": {
+      "label": "SOLD"
+    }
+  },
+  "subscription": {
+    "title": "Subscription",
+    "description": "Pricing to fit the needs of any companie size.",
+    "badge": {
+      "popular": "POPULAR"
+    },
+    "button": {
+      "submit": "Submit"
+    },
+    "starter": {
+      "name": "Starter",
+      "features": {
+        "automated": "Automated Reporting",
+        "faster": "Faster Processing",
+        "customizations": "Customizations"
+      },
+      "desc": "Literally you probably haven't heard of them jean shorts."
+    },
+    "basic": {
+      "name": "Basic",
+      "features": {
+        "everything": "Everything in Starter",
+        "builds": "100 Builds",
+        "progress": "Progress Reports",
+        "premium": "Premium Support"
+      },
+      "desc": "Literally you probably haven't heard of them jean shorts."
+    },
+    "plus": {
+      "name": "Plus",
+      "features": {
+        "everything": "Everything in Basic",
+        "builds": "Unlimited Builds",
+        "analytics": "Advanced Analytics",
+        "evaluations": "Company Evaluations"
+      },
+      "desc": "Literally you probably haven't heard of them jean shorts."
+    }
+  },
+  "notFound": {
+    "title": "THE PAGE YOU WERE LOOKING FOR DOESN'T EXIST.",
+    "button": {
+      "return": "Return Home Page"
+    }
+  },
+  "carDetails": {
+    "breadcrumbs": {
+      "main": "Main",
+      "catalog": "Catalog"
+    },
+    "href": {
+      "tour": "modal=CAR_PHOTO_TOUR",
+      "tourPhoto": "modal=CAR_PHOTO_TOUR&photoId=0",
+      "videoTour": "modal=CAR_VIDEO_TOUR"
+    },
+    "showP": {
+      "label": "Show all photos"
+    },
+    "whatchV": {
+      "label": "Watch Video"
+    },
+    "exterior": {
+      "color": "exterior color"
+    },
+    "interior": {
+      "color": "interior color"
+    },
+    "description": {
+      "title": "Car descriptions"
+    },
+    "documents": {
+      "title": "Documents"
+    },
+    "vehicle": {
+      "description": "Vehicle specifications and configurations may vary slightly due to potential discrepancies in the description."
+    },
+    "price": {
+      "title": "Price"
+    },
+    "button": {
+      "sold": "Sold",
+      "reserve": "Reserve",
+      "outOfStock": "Out of Stock",
+      "favorite": {
+        "addTo": "Add to Favorite",
+        "already": "Favorited"
+      }
+    },
+    "mobile": {
+      "button": {
+        "sold": "Sold",
+        "reserve": "Reserve",
+        "outOfStock": "Out of Stock"
+      }
+    },
+    "partnersCar": {
+      "title": "Partner’s Car"
+    },
+    "downloadPdf": {
+      "title": {
+        "pdf": "Download",
+        "with": "With Price",
+        "without": "Without Price"
+      },
+      "button": "Download"
+    },
+    "confirm": {
+      "button": "Continue and Reserve"
+    }
+  },
+  "socialAuth": {
+    "googleContine": {
+      "title": "Continue with Google"
+    },
+    "facebookContine": {
+      "title": "Continue with Facebook"
+    },
+    "or": {
+      "title": "OR"
+    }
+  },
+  "forgotPassword": {
+    "email": {
+      "placeholder": "example@mail.com",
+      "title": "Email address"
+    },
+    "button": {
+      "send": "Send"
+    }
+  },
+  "refreshPass": {
+    "successfully": {
+      "title": "Your password has been updated successfully!"
+    },
+    "button": {
+      "choose": "Choose your car",
+      "update": "Update password"
+    },
+    "update": {
+      "title": "Update your password"
+    },
+    "password": {
+      "title": "New password",
+      "placeholder": "Enter new password",
+      "confirm": {
+        "title": "Confirm password",
+        "placeholder": "Confirm password"
+      }
+    }
+  },
+  "confirmRegister": {
+    "successfully": {
+      "title": "Your account has been successfully created!"
+    },
+    "button": {
+      "choose": "Choose your car"
+    }
+  },
+  "updatePassword": {
+    "title": "Update your password",
+    "form": {
+      "currentPassword": {
+        "label": "Current password",
+        "placeholder": "Enter your password"
+      },
+      "newPassword": {
+        "label": "New password",
+        "placeholder": "Enter new password"
+      },
+      "confirmPassword": {
+        "label": "Confirm password",
+        "placeholder": "Confirm password"
+      },
+      "button": {
+        "update": "Update password"
+      }
+    }
+  },
+  "account": {
+    "navbar": {
+      "account": "account",
+      "accountPartner": "account-partner",
+      "password": "password",
+      "favorites": "favorites",
+      "orders": "orders",
+      "carSubscriptions": "car-subscriptions",
+      "partnerCarsList": "partner-cars-list"
+    }
+  },
+  "deleteAccount": {
+    "modal": {
+      "text": {
+        "delete": {
+          "description": "You are about to permanently delete your account. This action cannot be undone, and all your data, including personal information, saved settings, and order history, will be lost with no possibility of recovery."
+        }
+      }
+    },
+    "form": {
+      "password": {
+        "current": {
+          "title": "Current password",
+          "placeholder": "Enter your password"
+        }
+      }
+    },
+    "button": {
+      "cancel": "Cancel",
+      "confirm": "Confirm the delete"
+    },
+    "toast": {
+      "success": {
+        "delete": {
+          "title": "Your account has been deleted successfully."
+        }
+      }
+    }
+  },
+  "deleteAccountSchema": {
+    "password": {
+      "required": "Password is required"
+    }
+  },
+  "accountPartner": {
+    "title": "Account Partner Information",
+    "form": {
+      "companyName": {
+        "label": "Company name",
+        "placeholder": "Enter your company name"
+      },
+      "taxNumber": {
+        "label": "Tax number",
+        "placeholder": "Enter your tax number"
+      },
+      "uploadDocuments": {
+        "label": "Upload your passport and company registration",
+        "text": "Select a file"
+      },
+      "uploadedFiles": {
+        "label": "Uploaded Files"
+      },
+      "emailAddress": {
+        "label": "Email address",
+        "placeholder": "example@mail.com"
+      },
+      "phoneNumber": {
+        "label": "Phone number"
+      },
+      "buttn": {
+        "update": "Update info"
+      }
+    }
+  },
+  "passwordInformation": {
+    "title": "Update your password",
+    "form": {
+      "current": {
+        "title": "Current password",
+        "placeholder": "Enter your password"
+      },
+      "new": {
+        "title": "New password",
+        "placeholder": "Enter new password"
+      },
+      "confirm": {
+        "title": "Confirm password",
+        "placeholder": "Confirm password"
+      }
+    },
+    "button": {
+      "update": "Update password"
+    }
+  },
+  "yourOrders": {
+    "title": "Your orders",
+    "car": {
+      "title": "Car"
+    },
+    "date": {
+      "title": "Date"
+    },
+    "status": {
+      "title": "Status"
+    },
+    "price": {
+      "title": "Price"
+    },
+    "order": {
+      "title": "Order"
+    },
+    "payment": {
+      "status": "Payment status:"
+    },
+    "documents": {
+      "title": "Documents:"
+    },
+    "update": {
+      "title": "Last update:"
+    },
+    "noOrdersMessage": "You have no orders",
+    "button": {
+      "chooseCar": "Choose Your Car"
+    }
+  },
+  "carSubscriptions": {
+    "title": "Car Subscriptions",
+    "input": {
+      "placeholder": "Enter car"
+    },
+    "models": {
+      "title": "All models"
+    },
+    "model": {
+      "title": "Model:"
+    },
+    "button": {
+      "save": "Save"
+    }
+  },
+  "yourCars": {
+    "title": "Your Cars",
+    "exterior": {
+      "label": "exterior",
+      "color": "color:"
+    },
+    "interior": {
+      "label": "interior",
+      "color": "color:"
+    },
+    "button": {
+      "seeMore": "See more",
+      "delete": "Delete",
+      "edit": "Edit",
+      "addCar": "Add car"
+    },
+    "badge": {
+      "inactive": {
+        "label": "INACTIVE"
+      },
+      "deleted": {
+        "label": "DELETED"
+      }
+    },
+    "toast": {
+      "success": {
+        "delete": "Car deleted"
+      }
+    },
+    "modal": {
+      "title": "Are you sure ?",
+      "label": "Are you sure you want to delete this vehicle? This action is irreversible, and the data cannot be restored.",
+      "button": {
+        "cancel": "Cancel",
+        "delete": "Delete"
+      }
+    },
+    "nocars": {
+      "title": "You have no added the cars"
+    }
+  },
+  "accountPartnerCars": {
+    "title": "Account Partner Cars",
+    "form": {
+      "modelName": {
+        "label": "Model name",
+        "placeholder": "Chose model"
+      },
+      "specification": {
+        "label": "Specification",
+        "placeholder": "Enter specification"
+      },
+      "year": {
+        "label": "Year of manufacture",
+        "placeholder": "Enter year"
+      },
+      "vin": {
+        "label": "VIN",
+        "placeholder": "Enter VIN"
+      },
+      "price": {
+        "label": "Price",
+        "placeholder": "Enter price"
+      },
+      "uploadPhotos": {
+        "label": "Upload car photos"
+      },
+      "attachedPhotos": {
+        "label": "Uploaded files"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Description"
+      },
+      "externalColor": {
+        "label": "External color",
+        "placeholder": "External color"
+      },
+      "insideColor": {
+        "label": "Inside color",
+        "placeholder": "Inside color"
+      },
+      "uploadDocuments": {
+        "label": "Upload extra car documents"
+      },
+      "attachedDocuments": {
+        "label": "Uploaded Files"
+      },
+      "carLocation": {
+        "label": "Car location, Country",
+        "placeholder": "Chose country"
+      },
+      "postCode": {
+        "label": "Post code",
+        "placeholder": "Post code"
+      },
+      "commentary": {
+        "label": "Commentary",
+        "placeholder": "Commentary"
+      },
+      "button": {
+        "continue": "Continue"
+      },
+      "tooltip": {
+        "error": "not possible, your account has not been verified"
+      }
+    },
+    "modal": {
+      "thankYou": {
+        "label": "Thank you!"
+      },
+      "thankYouRequest": {
+        "title": "Thank you, your request has been accepted. Soon it will be processed and the car will appear on the website. If there is not enough information, our manager will contact you."
+      },
+      "thankYouUpdate": {
+        "title": "Thank you, your update has been accepted."
+      }
+    }
+  },
+  "accountInformation": {
+    "title": "Account information",
+    "form": {
+      "firstName": {
+        "label": "First name",
+        "placeholder": "Enter your name"
+      },
+      "lastName": {
+        "label": "Last name",
+        "placeholder": "Enter your surname"
+      },
+      "emailAddress": {
+        "label": "Email address",
+        "placeholder": "example@mail.com"
+      },
+      "city": {
+        "label": "City",
+        "placeholder": "Enter your city"
+      },
+      "phoneNumber": {
+        "label": "Phone number"
+      },
+      "button": {
+        "update": "Update info"
+      }
+    }
+  },
+  "errorComponent": {
+    "error": {
+      "title": "An error occurred."
+    },
+    "tryAgain": {
+      "title": "Please, try again later"
+    }
+  },
+  "userMenu": {
+    "options": {
+      "myAccount": "My Account",
+      "myOrders": "My orders",
+      "favorites": "Favorites",
+      "carsList": "Cars list",
+      "darkTheme": "Dark theme",
+      "button": {
+        "logOut": "Log out"
+      }
+    }
+  },
+  "mobileNavMenu": {
+    "title": {
+      "welcomeTo": "Welcome to WeltCar - Your Gateway to",
+      "luxury": "Luxury Automotive Excellence"
+    },
+    "links": {
+      "catalog": "catalog",
+      "aboutUs": "about us",
+      "blog": "blog",
+      "contactUs": "contact us",
+      "findCar": "find car",
+      "addCar": "add car"
+    }
+  },
+  "accountSchema": {
+    "name": {
+      "min": "Name is too short",
+      "max": "Name is too long",
+      "required": "Name is required"
+    },
+    "surname": {
+      "min": "Surname is too short",
+      "max": "Surname is too long"
+    },
+    "city": {
+      "min": "City name is too short",
+      "max": "City name is too long"
+    }
+  },
+  "accountPartnerSchema": {
+    "companyName": {
+      "min": "Company name is too short",
+      "max": "Company name is too long",
+      "required": "Company name is required"
+    },
+    "taxNumber": {
+      "required": "Tax number is required"
+    },
+    "documents": {
+      "unsuported": "Unsupported file type",
+      "required": "Document is required"
+    },
+    "email": {
+      "invalid": "Invalid email",
+      "required": "Email is required"
+    },
+    "phone": {
+      "required": "Phone number is required"
+    }
+  },
+  "partnerCarsSchema": {
+    "model": {
+      "idRequired": "ID is required",
+      "brandRequired": "Brand name is required",
+      "modelRequired": "Model name is required",
+      "required": "Model is required"
+    },
+    "specification": {
+      "required": "Specification is required"
+    },
+    "year": {
+      "required": "Year is required"
+    },
+    "vin": {
+      "required": "VIN is required"
+    },
+    "price": {
+      "required": "Price is required"
+    },
+    "photos": {
+      "unsupported": "Unsupported file type",
+      "required": "Photo is required",
+      "max": "Photo is too long"
+    },
+    "photosTwo": {
+      "unsupported": "Unsupported file type",
+      "required": "Photo is required",
+      "max": "Photo is too long",
+      "requiredTwo": "Photo is required"
+    },
+    "description": {
+      "max": "Description is too long",
+      "required": "Description is required"
+    },
+    "innerColor": {
+      "required": "Inside color is required"
+    },
+    "outerColor": {
+      "required": "Outer color is required"
+    },
+    "documents": {
+      "unsupported": "Unsupported file type",
+      "required": "Document is required",
+      "max": "Document is too long"
+    },
+    "country": {
+      "idRequired": "ID is required",
+      "nameRequired": "Country is required",
+      "required": "Country is required"
+    },
+    "postCode": {
+      "required": "Index code is required"
+    },
+    "commentary": {
+      "required": "Commentary is too long"
+    }
+  },
+  "updatePassSchema": {
+    "password": {
+      "min": "Password must be at least 8 characters",
+      "max": "Password must be less than 50 characters",
+      "matchesLow": "Password must contain at least one lowercase letter",
+      "matchesUp": "Password must contain at least one uppercase letter",
+      "matchesNumb": "Password must contain at least one number",
+      "required": "Password is required"
+    },
+    "newPassword": {
+      "min": "Password must be at least 8 characters",
+      "max": "Password must be less than 50 characters",
+      "matchesLow": "Password must contain at least one lowercase letter",
+      "matchesUp": "Password must contain at least one uppercase letter",
+      "matchesNumb": "Password must contain at least one number",
+      "required": "Password is required"
+    },
+    "confirm": {
+      "oneOf": "Passwords must match",
+      "required": "Confirm password is required"
+    }
+  },
+  "confirmSchema": {
+    "confirm": {
+      "oneOf": "You need to accept the Privacy Policy"
+    }
+  },
+  "feedbackSchema": {
+    "name": {
+      "min": "Name is too short",
+      "max": "Name is too long",
+      "required": "Name is required"
+    },
+    "email": {
+      "invalid": "Invalid email",
+      "required": "Email is required"
+    },
+    "message": {
+      "min": "Message is too short",
+      "max": "Message is too long",
+      "required": "Message is required"
+    }
+  },
+  "findCarSchema": {
+    "name": {
+      "min": "Name is too short",
+      "max": "Name is too long",
+      "required": "Name is required"
+    },
+    "email": {
+      "invalid": "Invalid email",
+      "required": "Email is required"
+    },
+    "phone": {
+      "matches": "Invalid phone number",
+      "required": "Phone is required"
+    },
+    "brand": {
+      "min": "Brand name is too short",
+      "max": "Brand name is too long",
+      "required": "Brand name is required"
+    },
+    "model": {
+      "min": "Model name is too short",
+      "max": "Model name is too long",
+      "required": "Model name is required"
+    },
+    "color": {
+      "min": "Color name is too short",
+      "max": "Color name is too long",
+      "required": "Color name is required"
+    },
+    "specification": {
+      "min": "Specification is too short",
+      "max": "Specification is too long"
+    },
+    "additional": {
+      "min": "Additional details is too short",
+      "max": "Additional details is too long"
+    },
+    "engine": {
+      "idRequired": "ID is required",
+      "typeRequired": "Engine type is required",
+      "required": "Engine type is required"
+    },
+    "request": {
+      "idRequired": "ID is required",
+      "typeRequired": "Request time is required",
+      "required": "Request time is required"
+    }
+  },
+  "refreshPasswordSchema": {
+    "newPassword": {
+      "min": "Password must be at least 8 characters",
+      "max": "Password must be less than 50 characters",
+      "matchesLow": "Password must contain at least one lowercase letter",
+      "matchesUp": "Password must contain at least one uppercase letter",
+      "matchesNumb": "Password must contain at least one number",
+      "required": "Password is required"
+    },
+    "confirm": {
+      "oneOf": "Passwords must match",
+      "required": "Confirm password is required"
+    }
+  },
+  "subscribeSchema": {
+    "email": {
+      "invalid": "Invalid email",
+      "required": "Email is required"
+    }
+  },
+  "forgotPasswordSchema": {
+    "email": {
+      "invalid": "Invalid email",
+      "required": "Email is required"
+    }
+  },
+  "loginSchema": {
+    "email": {
+      "invalid": "Invalid email",
+      "required": "Email is required"
+    },
+    "password": {
+      "min": "Password must be at least 8 characters",
+      "max": "Password must be less than 50 characters",
+      "matchesLow": "Password must contain at least one lowercase letter",
+      "matchesUp": "Password must contain at least one uppercase letter",
+      "matchesNumb": "Password must contain at least one number",
+      "required": "Password is required"
+    }
+  },
+  "signUpSchema": {
+    "name": {
+      "min": "Name is too short",
+      "max": "Name is too long",
+      "required": "Name is required"
+    },
+    "email": {
+      "invalid": "Invalid email",
+      "required": "Email is required"
+    },
+    "phone": {
+      "required": "Phone is required"
+    },
+    "password": {
+      "min": "Password must be at least 8 characters",
+      "max": "Password must be less than 50 characters",
+      "matchesLow": "Password must contain at least one lowercase letter",
+      "matchesUp": "Password must contain at least one uppercase letter",
+      "matchesNumb": "Password must contain at least one number",
+      "required": "Password is required"
+    },
+    "term": {
+      "oneOf": "You must accept the terms and conditions of the privacy policy",
+      "required": "You must accept the terms and conditions of the privacy policy"
+    }
+  },
+  "signUpPartnerSchema": {
+    "companyName": {
+      "min": "Company name is too short",
+      "max": "Company name is too long",
+      "required": "Company name is required"
+    },
+    "tax": {
+      "required": "Tax number is required"
+    },
+    "files": {
+      "unsupported": "Unsupported file type",
+      "fRequired": "Document is required",
+      "required": "Document is required"
+    },
+    "email": {
+      "invalid": "Invalid email",
+      "required": "Email is required"
+    },
+    "phone": {
+      "required": "Phone is required"
+    },
+    "password": {
+      "min": "Password must be at least 8 characters",
+      "max": "Password must be less than 50 characters",
+      "matchesLow": "Password must contain at least one lowercase letter",
+      "matchesUp": "Password must contain at least one uppercase letter",
+      "matchesNumb": "Password must contain at least one number",
+      "required": "Password is required"
+    },
+    "term": {
+      "oneOf": "You must accept the terms and conditions of the partner agreement",
+      "required": "You must accept the terms and conditions of the partner agreement"
+    }
+  },
+  "searchSchema": {
+    "search": {
+      "min": "Name is too short",
+      "max": "Name is too long",
+      "required": "Name is required"
+    }
+  },
+  "cookieAlert": {
+    "text": {
+      "description": " We use cookies to improve your experience and for ads personalisation, by continuing to use this website, you are agreeing to our"
+    },
+    "link": {
+      "policy": "cookie policy"
+    },
+    "button": {
+      "accept": "Accept"
+    }
+  },
+  "lookingFor": {
+    "title": {
+      "looking": "We are looking for"
+    },
+    "subtitle": {
+      "updating": "Here is the live updating list of the vehicles, we are currently looking for. Feel free to offer us.",
+      "looking": "We are looking for"
+    },
+    "filter": {
+      "button": {
+        "filters": "Filter",
+        "apply": "Apply"
+      }
+    }
+  },
+  "footer": {
+    "title": {
+      "weltcarTo": "WeltCar - Your Gateway to Luxury Automotive Excellence",
+      "luxury": "Luxury Automotive Excellence"
+    },
+    "quickLink": {
+      "title": "Quick Link",
+      "catalog": "Catalog",
+      "about": "About",
+      "contact": "Contact",
+      "soldCar": "Sold Car",
+      "carsSanted": "Cars Wanted"
+    },
+    "contact": {
+      "title": "Contact",
+      "street": "Theodor-Fontane-Straße 2,",
+      "streetCode": "22848 Norderstedt"
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Subscribe our newsletter to get our latest update & news",
+      "input": "example@mail.com"
+    },
+    "privacy": "Privacy Policy",
+    "legal": "Legal Notice",
+    "cookie": "Cookie Policy",
+    "copyright": "Copyright"
+  }
+}
